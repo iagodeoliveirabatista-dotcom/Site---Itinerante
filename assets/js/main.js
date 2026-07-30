@@ -265,7 +265,7 @@
     spinePath.setAttribute("stroke-dasharray", "4 7");
     spinePath.setAttribute("stroke-linecap", "round");
     spinePath.setAttribute("fill", "none");
-    spinePath.setAttribute("opacity", "0.28");
+    spinePath.setAttribute("opacity", "0.75"); // Aumentado de 0.28 para ficar bem mais marcante
     spinePath.setAttribute("mask", "url(#spine-mask)"); // Aplica máscara para animação
 
     // Máscara sólida para animar a linha tracejada (revelando-a aos poucos)
