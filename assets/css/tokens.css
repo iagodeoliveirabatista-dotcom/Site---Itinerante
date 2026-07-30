@@ -1,0 +1,100 @@
+/* Itinerante — Design tokens
+   Papel & Tinta. Três valores declarados; o resto são claridades deles.
+   Não existe acento colorido nem paleta semântica. */
+
+:root {
+  /* --- Cor: valores declarados --- */
+  --papel: #ffffff;
+  --bege: #f2ede5;
+  --tinta: #111111;
+
+  /* Bege em outras claridades */
+  --bege-50: #faf8f4;
+  --bege-100: #f7f3ec;
+  --bege-200: #f2ede5;
+  --bege-300: #e7e0d6;
+  --bege-400: #d6ccbe;
+  --bege-500: #c2b5a3;
+
+  /* Tinta em outras claridades */
+  --tinta-300: #a8a29b;
+  --tinta-400: #8a8580;
+  --tinta-500: #6b6763;
+  --tinta-600: #4a4643;
+  --tinta-700: #2e2b29;
+  --tinta-900: #111111;
+
+  /* Aliases legados (arquivos antigos) — não usar em trabalho novo */
+  --sand-100: var(--bege-100);
+  --sand-200: var(--bege-300);
+  --sand-300: var(--bege-400);
+  --bone: var(--papel);
+  --ink: var(--tinta);
+  --cognac: var(--tinta-600);
+  --olive: var(--tinta-600);
+
+  /* --- Linha --- */
+  --hairline: var(--bege-300);
+  --hairline-strong: var(--bege-400);
+  --border: 1px solid var(--hairline);
+  --border-strong: 1px solid var(--hairline-strong);
+  --border-ink: 1px solid var(--tinta-900);
+  --dash: 2px 6px; /* stroke-dasharray / border-style dashed do sistema */
+
+  /* --- Raio --- */
+  --r-0: 0;          /* foto, faixa full-bleed */
+  --r-check: 2px;
+  --r-control: 4px;  /* botão, input, select */
+  --r-card: 8px;     /* card, dialog */
+  --r-panel: 14px;
+  --r-pill: 999px;   /* badge, tag, avatar, ícone-botão */
+
+  /* --- Sombra: tinta quente, muito difusa --- */
+  --shadow-none: none;
+  --shadow-sm: 0 1px 2px rgba(25, 21, 18, 0.05);
+  --shadow-md: 0 14px 34px -14px rgba(25, 21, 18, 0.18);
+  --shadow-lg: 0 28px 70px -22px rgba(25, 21, 18, 0.24);
+
+  /* --- Transparência: só scrim de dialog e véu de chip --- */
+  --overlay-scrim: rgba(17, 17, 17, 0.44);
+  --overlay-image: linear-gradient(to top, rgba(17, 17, 17, 0.62), rgba(17, 17, 17, 0));
+  --veil-ink: rgba(17, 17, 17, 0.06);
+  --chip-veil: rgba(255, 255, 255, 0.88);
+  --blur-veil: blur(6px);
+  --blur-scrim: blur(2px);
+
+  /* --- Foco --- */
+  --focus-ring: 0 0 0 2px var(--papel), 0 0 0 4px var(--tinta-900);
+
+  /* --- Movimento: tudo desliza, nada quica --- */
+  --ease-glide: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-hover: 140ms;
+  --dur-state: 240ms;
+  --dur-overlay: 420ms;
+  --shift: 16px; /* deslocamento curto que acompanha o fade */
+
+  /* --- Layout: grade de 4px --- */
+  --container: 1280px;
+  --gutter: 40px;
+  --gap: 24px;
+  --measure: 720px;
+  --section-y: 104px; /* respiro 80–120px */
+  --header-h: 76px;
+
+  /* --- Tipografia --- */
+  --font-display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+
+  --track-display: -0.015em;
+  --track-eyebrow: 0.18em;
+  --track-wordmark: 0.32em;
+
+  --t-display-1: clamp(3.25rem, 6.4vw, 6.25rem); /* 52 → 100 */
+  --t-display-2: clamp(2.25rem, 3.8vw, 3.5rem);  /* 36 → 56 */
+  --t-display-3: 1.75rem;                        /* 28 */
+  --t-display-4: 1.375rem;                       /* 22 — piso do serif é 18px */
+  --t-body: 1.125rem;                            /* 18 */
+  --t-body-sm: 0.9375rem;                        /* 15 */
+  --t-meta: 0.8125rem;                           /* 13 */
+  --t-eyebrow: 0.6875rem;                        /* 11 */
+}
