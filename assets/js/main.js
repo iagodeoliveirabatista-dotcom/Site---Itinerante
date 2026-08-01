@@ -375,6 +375,8 @@
   document.addEventListener("click", function (e) {
     var btn = e.target.closest(".piece__save");
     if (!btn) return;
+    // Impede que o clique no coração acione o link do card (peca.html)
+    e.preventDefault();
     btn.setAttribute("aria-pressed", btn.getAttribute("aria-pressed") === "true" ? "false" : "true");
   });
 })();

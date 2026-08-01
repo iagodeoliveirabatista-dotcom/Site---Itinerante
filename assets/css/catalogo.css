@@ -37,6 +37,18 @@
   gap: var(--gap);
 }
 
+/* Cada card vira um link para a página de detalhe, sem herdar sublinhado */
+.piece__link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border-radius: var(--r-card);
+}
+.piece__link:focus-visible {
+  outline: 2px solid var(--tinta-900);
+  outline-offset: 3px;
+}
+
 /* Na grade, o card ganha largura fluida da coluna */
 .catalog__grid .piece { width: 100%; }
 

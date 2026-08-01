@@ -1,0 +1,123 @@
+/* Itinerante — Página de detalhe da peça
+   Camada aditiva. Reaproveita tokens, .photo, .btn, .display, .eyebrow, .meta. */
+
+.peca {
+  background: var(--papel);
+  padding-block: var(--section-y);
+}
+
+/* Migalha de pão */
+.peca__breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--t-meta);
+  color: var(--tinta-500);
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+.peca__breadcrumb a { color: var(--tinta-500); text-decoration: none; }
+.peca__breadcrumb a:hover { color: var(--tinta-900); }
+.peca__breadcrumb .icon { color: var(--tinta-400); }
+
+/* Duas colunas: foto | informações */
+.peca__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+
+.peca__media { position: sticky; top: 96px; }
+.peca__media .photo { border: var(--border); border-radius: var(--r-card); }
+
+/* Coluna de informações */
+.peca__info {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.peca__price {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.peca__retail {
+  font-size: var(--t-meta);
+  color: var(--tinta-500);
+  text-decoration: line-through;
+}
+
+.peca__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.peca__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--t-eyebrow);
+  font-weight: 500;
+  letter-spacing: var(--track-eyebrow);
+  text-transform: uppercase;
+  color: var(--tinta-700);
+  background: var(--bege-200);
+  border-radius: var(--r-pill);
+  padding: 7px 14px;
+}
+
+.peca__desc {
+  color: var(--tinta-700);
+  line-height: 1.6;
+  max-width: var(--measure);
+}
+
+/* Ficha técnica */
+.peca__specs {
+  border-top: var(--border);
+  padding-top: 8px;
+}
+.peca__spec {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 12px;
+  border-bottom: var(--border);
+  font-size: var(--t-meta);
+}
+.peca__spec dt { color: var(--tinta-500); }
+.peca__spec dd { color: var(--tinta-900); text-align: right; }
+
+/* Ações de contato */
+.peca__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.peca__note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--t-meta);
+  color: var(--tinta-500);
+}
+.peca__note .icon { color: var(--tinta-700); }
+
+/* Estado "não encontrada" */
+.peca__missing {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: var(--measure);
+}
+
+/* Responsivo — empilha abaixo de 900px */
+@media (max-width: 900px) {
+  .peca__grid { grid-template-columns: minmax(0, 1fr); }
+  .peca__media { position: static; }
+}
