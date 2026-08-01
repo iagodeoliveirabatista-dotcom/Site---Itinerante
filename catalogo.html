@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo · Itinerante · Brechó de luxo por consignação</title>
+<meta name="description" content="Catálogo completo de peças de luxo autenticadas por duas especialistas independentes. Bolsas, roupas e sapatos por consignação.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/itinerante.css">
+<link rel="stylesheet" href="assets/css/catalogo.css">
+</head>
+
+<body data-loading="true">
+
+<!-- LINHA VERTICAL NO CANTO DIREITO (SUBSTITUINDO O SCROLLBAR NATIVO DO EDGE) -->
+<div class="right-scroll-line" aria-hidden="true">
+  <div class="right-scroll-line__progress" id="right-scroll-progress"></div>
+</div>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a class="logo" href="index.html#topo" aria-label="Itinerante, página inicial">
+      <svg class="logo__mark" viewBox="0 0 44 48" fill="none" aria-hidden="true">
+        <circle cx="16" cy="42" r="3" fill="currentColor"/>
+        <path d="M 16 42 L 16 18 C 16 8 6 8 6 15 C 6 22 16 22 38 22"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-dasharray="2 4"/>
+        <circle cx="38" cy="22" r="3" fill="currentColor"/>
+      </svg>
+      <span class="logo__word">Itinerante</span>
+    </a>
+
+    <nav class="header__nav" aria-label="Principal">
+      <a class="header__link" href="catalogo.html" aria-current="page">Catálogo</a>
+      <a class="header__link" href="index.html#consignar">Consignar</a>
+      <a class="header__link" href="index.html#faq">Perguntas</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" type="button" aria-label="Buscar">
+        <i class="icon" data-icon="search" style="--icon-size:18px" aria-hidden="true"></i>
+      </button>
+      <button class="icon-btn" type="button" aria-label="Peças salvas">
+        <i class="icon" data-icon="heart" style="--icon-size:18px" aria-hidden="true"></i>
+      </button>
+      <button class="icon-btn" type="button" aria-label="Sacola">
+        <i class="icon" data-icon="shopping-bag" style="--icon-size:18px" aria-hidden="true"></i>
+      </button>
+      <button class="icon-btn header__menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i class="icon" data-icon="menu" style="--icon-size:20px" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================
+     DRAWER MOBILE
+     ============================================================ -->
+<div class="drawer" id="mobile-menu" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu principal">
+  <div class="drawer__backdrop" data-drawer-close></div>
+  <div class="drawer__panel">
+    <div class="drawer__head">
+      <span class="logo__word">Menu</span>
+      <button class="icon-btn" type="button" aria-label="Fechar menu" data-drawer-close>
+        <i class="icon" data-icon="x" style="--icon-size:20px" aria-hidden="true"></i>
+      </button>
+    </div>
+    <nav class="drawer__nav" aria-label="Navegação mobile">
+      <a class="drawer__link" href="catalogo.html" data-drawer-close>Catálogo</a>
+      <a class="drawer__link" href="index.html#consignar" data-drawer-close>Consignar</a>
+      <a class="drawer__link" href="index.html#faq" data-drawer-close>Perguntas</a>
+    </nav>
+    <div class="drawer__foot">
+      <p class="eyebrow">Brechó de luxo por consignação</p>
+      <p class="meta">São Paulo · contato@itinerante.com.br</p>
+    </div>
+  </div>
+</div>
+
+
+<main>
+
+<!-- ============================================================
+     CATÁLOGO — o card de peça deixa o trilho e ocupa a grade
+     ============================================================ -->
+<section class="catalog" id="catalogo" aria-label="Catálogo de peças">
+  <div class="container">
+
+    <div class="catalog__head">
+      <p class="eyebrow">Catálogo</p>
+      <h1 class="display display--2">Toda peça em circulação, em um só lugar.</h1>
+      <p class="lede">
+        Cada peça passou por duas especialistas independentes antes de aparecer aqui.
+        Preço de venda ao lado do preço de varejo, com o estado sempre declarado.
+      </p>
+      <p class="catalog__count meta">
+        <i class="icon" data-icon="package" style="--icon-size:14px" aria-hidden="true"></i>
+        8 de 214 peças em vitrine · Atualizado toda terça
+      </p>
+    </div>
+
+    <div class="catalog__grid">
+
+      <article class="piece">
+        <div class="piece__media">
+          <div class="photo photo--3x4">
+            <img class="photo__img" src="assets/img/catalogo/hermes-foulard.png"
+                 alt="Foulard 90 em seda da Hermès" loading="lazy">
+            <span class="photo__veil"></span>
+          </div>
+          <button class="piece__save" type="button" aria-pressed="false"
+                  aria-label="Salvar Foulard 90 em seda">
+            <i class="icon" data-icon="heart" style="--icon-size:16px" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="piece__body">
+          <p class="eyebrow">Hermès</p>
+          <h2 class="display display--4">Foulard 90 em seda</h2>
+          <p class="piece__price">
+            <span class="display display--4">R$ 2.900</span>
+            <span class="piece__retail">R$ 5.400 retail</span>
+          </p>
+          <p class="piece__meta">Único · Excelente estado</p>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece__media">
+          <div class="photo photo--3x4">
+            <img class="photo__img" src="assets/img/catalogo/bottega-cassette.png"
+                 alt="Bolsa Cassette Intrecciato da Bottega Veneta" loading="lazy">
+            <span class="photo__veil"></span>
+          </div>
+          <button class="piece__save" type="button" aria-pressed="false"
+                  aria-label="Salvar Cassette Intrecciato">
+            <i class="icon" data-icon="heart" style="--icon-size:16px" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="piece__body">
+          <p class="eyebrow">Bottega Veneta</p>
+          <h2 class="display display--4">Cassette Intrecciato</h2>
+          <p class="piece__price">
+            <span class="display display--4">R$ 12.800</span>
+            <span class="piece__retail">R$ 31.000 retail</span>
+          </p>
+          <p class="piece__meta">Único · Muito bom estado</p>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece__media">
+          <div class="photo photo--3x4">
+            <img class="photo__img" src="assets/img/catalogo/therow-blazer.png"
+                 alt="Blazer Vitto em lã da The Row" loading="lazy">
+            <span class="photo__veil"></span>
+          </div>
+          <button class="piece__save" type="button" aria-pressed="false"
+                  aria-label="Salvar Blazer Vitto em lã">
+            <i class="icon" data-icon="heart" style="--icon-size:16px" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="piece__body">
+          <p class="eyebrow">The Row</p>
+          <h2 class="display display--4">Blazer Vitto em lã</h2>
+          <p class="piece__price">
+            <span class="display display--4">R$ 6.400</span>
+            <span class="piece__retail">R$ 14.900 retail</span>
+          </p>
+          <p class="piece__meta">Tamanho 38 · Excelente estado</p>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece__media">
+          <div class="photo photo--3x4">
+            <img class="photo__img" src="assets/img/catalogo/chanel-slingback.png"
+                 alt="Slingback bicolor da Chanel" loading="lazy">
+            <span class="photo__veil"></span>
+          </div>
+          <button class="piece__save" type="button" aria-pressed="false"
+                  aria-label="Salvar Slingback bicolor">
+            <i class="icon" data-icon="heart" style="--icon-size:16px" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="piece__body">
+          <p class="eyebrow">Chanel</p>
+          <h2 class="display display--4">Slingback bicolor</h2>
+          <p class="piece__price">
+            <span class="display display--4">R$ 8.400</span>
+            <span class="piece__retail">R$ 21.000 retail</span>
+          </p>
+          <p class="piece__meta">Tamanho 37 · Muito bom estado</p>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece__media">
+          <div class="photo photo--3x4">
+            <img class="photo__img" src="assets/img/catalogo/loropiana-casaco.png"
+                 alt="Casaco de cashmere da Loro Piana" loading="lazy">
+            <span class="photo__veil"></span>
+          </div>
+          <button class="piece__save" type="button" aria-pressed="false"
+                  aria-label="Salvar Casaco de cashmere">
+            <i class="icon" data-icon="heart" style="--icon-size:16px" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="piece__body">
+          <p class="eyebrow">Loro Piana</p>
+          <h2 class="display display--4">Casaco de cashmere</h2>
+          <p class="piece__price">
+            <span class="display display--4">R$ 9.200</span>
+            <span class="piece__retail">R$ 24.000 retail</span>
+          </p>
+          <p class="piece__meta">Tamanho 40 · Novo com etiqueta</p>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece__media">
+          <div class="photo photo--3x4">
+            <img class="photo__img" src="assets/img/catalogo/prada-saia.png"
+                 alt="Saia plissada da Prada" loading="lazy">
+            <span class="photo__veil"></span>
+          </div>
+          <button class="piece__save" type="button" aria-pressed="false"
+                  aria-label="Salvar Saia plissada">
+            <i class="icon" data-icon="heart" style="--icon-size:16px" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="piece__body">
+          <p class="eyebrow">Prada</p>
+          <h2 class="display display--4">Saia plissada</h2>
+          <p class="piece__price">
+            <span class="display display--4">R$ 3.100</span>
+            <span class="piece__retail">R$ 7.800 retail</span>
+          </p>
+          <p class="piece__meta">Tamanho 36 · Excelente estado</p>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece__media">
+          <div class="photo photo--3x4">
+            <img class="photo__img" src="assets/img/catalogo/saintlaurent-bota.png"
+                 alt="Bota Niki da Saint Laurent" loading="lazy">
+            <span class="photo__veil"></span>
+          </div>
+          <button class="piece__save" type="button" aria-pressed="false"
+                  aria-label="Salvar Bota Niki">
+            <i class="icon" data-icon="heart" style="--icon-size:16px" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="piece__body">
+          <p class="eyebrow">Saint Laurent</p>
+          <h2 class="display display--4">Bota Niki</h2>
+          <p class="piece__price">
+            <span class="display display--4">R$ 4.700</span>
+            <span class="piece__retail">R$ 11.200 retail</span>
+          </p>
+          <p class="piece__meta">Tamanho 38 · Muito bom estado</p>
+        </div>
+      </article>
+
+      <article class="piece">
+        <div class="piece__media">
+          <div class="photo photo--3x4">
+            <img class="photo__img" src="assets/img/catalogo/celine-triomphe.png"
+                 alt="Bolsa Triomphe em couro da Celine" loading="lazy">
+            <span class="photo__veil"></span>
+          </div>
+          <button class="piece__save" type="button" aria-pressed="false"
+                  aria-label="Salvar Triomphe em couro">
+            <i class="icon" data-icon="heart" style="--icon-size:16px" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="piece__body">
+          <p class="eyebrow">Celine</p>
+          <h2 class="display display--4">Triomphe em couro</h2>
+          <p class="piece__price">
+            <span class="display display--4">R$ 10.600</span>
+            <span class="piece__retail">R$ 26.500 retail</span>
+          </p>
+          <p class="piece__meta">Único · Excelente estado</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="catalog__more">
+      <p class="eyebrow">Ainda em digitalização</p>
+      <h2 class="display display--3">O restante das 214 peças entra aqui a cada terça.</h2>
+      <a class="btn btn--outline" href="index.html#consignar">
+        Consignar uma peça
+        <i class="icon" data-icon="arrow-right" style="--icon-size:16px" aria-hidden="true"></i>
+      </a>
+      <p class="meta">Atualizado toda terça · 18 peças novas nesta semana.</p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+
+<!-- ============================================================
+     RODAPÉ — faixa tinta
+     ============================================================ -->
+<footer class="foot">
+  <div class="container">
+
+    <div class="foot__top">
+      <a class="logo foot__logo" href="index.html#topo" aria-label="Itinerante, página inicial">
+        <svg class="logo__mark" viewBox="0 0 64 28" fill="none" aria-hidden="true">
+          <path d="M5 21C16 4 48 4 59 21" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-dasharray="2 6"/>
+          <circle cx="5" cy="21" r="3" fill="currentColor"/>
+          <circle cx="59" cy="21" r="3" fill="currentColor"/>
+        </svg>
+        <span class="logo__word">Itinerante</span>
+      </a>
+
+      <nav class="foot__nav" aria-label="Rodapé">
+        <div class="foot__col">
+          <p class="eyebrow">Loja</p>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="catalogo.html">Entraram esta semana</a>
+          <a href="catalogo.html">Peças salvas</a>
+        </div>
+        <div class="foot__col">
+          <p class="eyebrow">Consignar</p>
+          <a href="index.html#consignar">Como funciona</a>
+          <a href="index.html#consignar">Enviar uma peça</a>
+          <a href="index.html#consignar">Portal do consignante</a>
+        </div>
+        <div class="foot__col">
+          <p class="eyebrow">Institucional</p>
+          <a href="index.html#faq">Perguntas</a>
+          <a href="index.html#consignar">Como autenticamos</a>
+          <a href="mailto:contato@itinerante.com.br">
+            contato@itinerante.com.br
+            <i class="icon" data-icon="arrow-up-right" style="--icon-size:13px" aria-hidden="true"></i>
+          </a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="foot__bottom">
+      <p class="meta">Itinerante · Brechó de luxo por consignação</p>
+      <p class="meta">São Paulo · Atendimento de segunda a sexta, das 10h às 18h</p>
+    </div>
+
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script>window.ItineranteIconBase = "assets/icons";</script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

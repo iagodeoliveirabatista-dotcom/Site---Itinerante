@@ -1,0 +1,83 @@
+/* Itinerante — Catálogo
+   Camada aditiva. Só a grade e a foto real do card.
+   Reaproveita .piece, .photo e os tokens de tokens.css. */
+
+/* ============================================================
+   CABEÇALHO DO CATÁLOGO
+   ============================================================ */
+
+.catalog {
+  background: var(--papel);
+  padding-block: var(--section-y);
+}
+
+.catalog__head {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: var(--measure);
+  margin-bottom: clamp(40px, 5vw, 64px);
+}
+
+.catalog__count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+.catalog__count .icon { color: var(--tinta-900); }
+
+/* ============================================================
+   GRADE — o card de peça deixa o eixo x e ocupa a coluna
+   ============================================================ */
+
+.catalog__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--gap);
+}
+
+/* Na grade, o card ganha largura fluida da coluna */
+.catalog__grid .piece { width: 100%; }
+
+/* ============================================================
+   FOTO REAL DENTRO DO PHOTOFRAME
+   ============================================================ */
+
+.photo__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ============================================================
+   FAIXA DE ENCERRAMENTO — leva à consignação
+   ============================================================ */
+
+.catalog__more {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: clamp(56px, 6vw, 80px);
+  padding-top: 40px;
+  border-top: var(--border);
+}
+
+/* ============================================================
+   RESPONSIVO — acompanha os pontos de quebra do sistema
+   ============================================================ */
+
+@media (max-width: 1180px) {
+  .catalog__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 900px) {
+  .catalog__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 520px) {
+  .catalog__grid { grid-template-columns: minmax(0, 1fr); }
+}
